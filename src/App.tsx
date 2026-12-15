@@ -1052,7 +1052,26 @@ export default function App() {
                 }}
               />
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 relative">
-                {/* Brand Cover Banner */}
+                                {/* Brand Cover Banner - Edge-to-Edge Fit */}
+                <div className="mb-10 rounded-2xl overflow-hidden border border-slate-700/80 shadow-2xl bg-[#041126]">
+                  <img
+                    src="/cover.png"
+                    alt="BodhStack — Understand Technology. Use It Better."
+                    className="w-full h-auto block object-cover"
+                  />
+                </div>
+
+                <div className="max-w-3xl space-y-6">
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-slate-700 text-xs font-mono text-blue-300">
+                    <span className="w-2 h-2 rounded-full bg-orange-500" />
+                    Research-Backed Technology Knowledge Platform
+                  </div>
+
+                  <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.12] text-white">
+                    Understand Technology.{' '}
+                    <span className="text-blue-400">Use It Better.</span>
+                  </h1>
+
                 <div className="mb-10 rounded-2xl overflow-hidden border border-slate-700/80 shadow-2xl">
                   <img
                     src="/cover.png"
