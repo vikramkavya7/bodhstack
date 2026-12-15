@@ -1041,7 +1041,8 @@ export default function App() {
         {activePage === 'home' && (
           <div>
             {/* Hero Section */}
-            <section className="bg-[#0B132B] text-white relative overflow-hidden">
+        <section style={{ backgroundColor: '#0B132B' }} className="text-white relative overflow-hidden">
+
               <div
                 className="absolute inset-0 opacity-15 pointer-events-none"
                 style={{
